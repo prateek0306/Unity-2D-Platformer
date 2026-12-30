@@ -39,9 +39,12 @@ Implemented collectible interactions and a player inventory system.
 
 *Gameplay screenshots coming soon.*
 
-## Gameplay Video
+## Gameplay Demonstration
 
-*Gameplay demonstration coming soon.*
+[![Watch Gameplay]([YOUR_YOUTUBE_LINK](https://youtu.be/vGMfBB0NRMs))](YOUR_YOUTUBE_LINK)
+
+A short gameplay demonstration showcasing player movement,
+platform traversal, collectible mechanics and level completion.
 
 ## Project Status
 
