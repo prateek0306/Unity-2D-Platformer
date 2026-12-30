@@ -39,12 +39,14 @@ Implemented collectible interactions and a player inventory system.
 
 *Gameplay screenshots coming soon.*
 
+
 ## Gameplay Demonstration
 
-[![Watch Gameplay]([YOUR_YOUTUBE_LINK](https://youtu.be/vGMfBB0NRMs))](YOUR_YOUTUBE_LINK)
+[![Watch Unity 2D Platformer Gameplay](https://img.youtube.com/vi/vGMfBB0NRMs/maxresdefault.jpg)](https://youtu.be/vGMfBB0NRMs)
 
-A short gameplay demonstration showcasing player movement,
-platform traversal, collectible mechanics and level completion.
+**Gameplay Showcase:** A short demonstration featuring player movement, platform traversal, collectible mechanics and level completion.
+
+[▶ Watch Full Gameplay on YouTube](https://youtu.be/vGMfBB0NRMs)
 
 ## Project Status
 
